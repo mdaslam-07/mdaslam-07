@@ -1,4 +1,8 @@
 
+<p align="center">
+  <img src="./github-banner.png" alt="H. Mohamed Aslam - GitHub Profile Banner" width="100%" />
+</p>
+
 <!-- ========== HEADER ========== -->
 
 <div align="center">
