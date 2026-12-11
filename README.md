@@ -189,6 +189,9 @@ Madurai | January 2024
   </a>
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mdaslam-07/mdaslam-07/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" />
+</p>
 
 <br/>
 
