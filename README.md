@@ -178,13 +178,17 @@ Madurai | January 2024
 
 <!-- ========== GITHUB STATS ========== -->
 
-## 📊 GitHub Statistics
+## 📈 Explore My GitHub
 
 <p align="center">
+  <a href="https://github.com/mdaslam-07?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-My%20Repositories-181717?style=for-the-badge&logo=github" />
+  </a>
   <a href="https://github.com/mdaslam-07">
-    <img src="https://img.shields.io/badge/View%20My-GitHub%20Contributions-181717?style=for-the-badge&logo=github" alt="View GitHub Contributions"/>
+    <img src="https://img.shields.io/badge/View-My%20Contributions-2EA44F?style=for-the-badge&logo=github" />
   </a>
 </p>
+
 
 <br/>
 
